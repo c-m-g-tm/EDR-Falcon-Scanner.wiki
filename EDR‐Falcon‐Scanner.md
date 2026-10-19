@@ -11,3 +11,7 @@ Welcome to the EDR-Falcon-Scanner wiki!
 <img width="1920" height="1030" alt="EDR Falcon Scanner Matrix" src="https://github.com/user-attachments/assets/d4890a00-2d9c-48fd-82e1-5fb0cbbf0947" />
 <br>
 <img width="1920" height="1030" alt="EDR Falcon Scanner Status" src="https://github.com/user-attachments/assets/bb34f33d-a165-4db5-ac1c-d75ed9073f69" />
+<br>
+Dashboard Next Version
+<br>
+<img width="1920" height="1030" alt="EDR Falcon Scanner Dashboard" src="https://github.com/user-attachments/assets/bce9d35f-7c63-4ba5-9102-b7bcb6bdbf42" />

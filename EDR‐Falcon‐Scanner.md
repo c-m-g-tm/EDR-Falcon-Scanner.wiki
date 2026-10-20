@@ -15,3 +15,4 @@ Welcome to the EDR-Falcon-Scanner wiki!
 Dashboard Next Version
 <br>
 <img width="1920" height="1030" alt="EDR Falcon Scanner Dashboard" src="https://github.com/user-attachments/assets/bce9d35f-7c63-4ba5-9102-b7bcb6bdbf42" />
+<img width="1364" height="830" alt="EDR Falcon Scanner Report html" src="https://github.com/user-attachments/assets/c141198e-2fc2-4c01-9112-24878a5e337a" />
